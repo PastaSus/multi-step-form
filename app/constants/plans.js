@@ -1,0 +1,50 @@
+export const plans = [
+  {
+    id: "arcade",
+    name: "Arcade",
+    icon: "/assets/images/icon-arcade.svg",
+    monthlyPrice: 9,
+    yearlyPrice: 90,
+    yearlyDiscount: "2 months free",
+  },
+  {
+    id: "advanced",
+    name: "Advanced",
+    icon: "/assets/images/icon-advanced.svg",
+    monthlyPrice: 12,
+    yearlyPrice: 120,
+    yearlyDiscount: "2 months free",
+  },
+  {
+    id: "pro",
+    name: "Pro",
+    icon: "/assets/images/icon-pro.svg",
+    monthlyPrice: 15,
+    yearlyPrice: 150,
+    yearlyDiscount: "2 months free",
+  },
+];
+
+export const addOns = [
+  {
+    id: "online-service",
+    name: "Online service",
+    description: "Access to multiplayer games",
+    monthlyPrice: 1,
+    yearlyPrice: 10,
+  },
+  {
+    id: "larger-storage",
+    name: "Larger storage",
+    description: "Extra 1TB of cloud save",
+    monthlyPrice: 2,
+    yearlyPrice: 20,
+  },
+  {
+    id: "customizable-profile",
+    name: "Customizable Profile",
+    description: "Custom theme on your profile",
+    monthlyPrice: 2,
+    yearlyPrice: 20,
+  },
+];
